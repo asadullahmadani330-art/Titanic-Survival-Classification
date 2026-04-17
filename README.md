@@ -1,0 +1,1 @@
+This project builds a machine learning model to predict passenger survival on the Titanic disaster dataset. The workflow includes data preprocessing, feature selection, model training using Logistic Regression, and evaluation using standard classification metrics.
